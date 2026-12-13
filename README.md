@@ -2,20 +2,19 @@
 
 <img src="hero.svg" width="100%" alt="Shreeya Joshi" />
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=36&duration=3500&pause=1200&color=FF8FC7&center=true&vCenter=true&width=800&height=70&lines=aspiring+ai+engineer;hindustani+classical+vocalist;nine+years+of+riyaz+and+counting" alt="typing animation" />
 
 <br/>
 
-<table align="center">
-<tr>
-<td align="center" valign="middle">
 <img src="profile.png" width="300" alt="Shreeya Joshi" />
-</td>
-<td align="center" valign="middle">
-<img src="about.svg" width="520" alt="About Me" />
-</td>
-</tr>
-</table>
+
+<br/><br/>
+
+<img src="quotes.svg" width="860" alt="rotating quotes" />
+
+</div>
+
+<br/>
 
 <div align="center">
 
