@@ -16,22 +16,22 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3>✿ currently</h3>
+<h3>Currently</h3>
 
-building a strong foundation in computer science<br/>
-learning data structures & algorithms<br/>
-studying machine learning and ai security<br/>
-strengthening my problem-solving, one question at a time
+Building a strong foundation in computer science<br/>
+Studying data structures and algorithms<br/>
+Learning machine learning and AI security<br/>
+Sharpening problem-solving through consistent practice
 
 </td>
 <td width="50%" valign="top">
 
-<h3>✿ looking for</h3>
+<h3>Looking For</h3>
 
-collaborators in ai/ml and data science<br/>
-ai security & open-source projects<br/>
-help with open-source contributions<br/>
-real-world ai applications worth building
+Collaborators in AI/ML and data science<br/>
+AI security and open-source projects<br/>
+Open-source contribution opportunities<br/>
+Real-world AI applications
 
 </td>
 </tr>
@@ -43,16 +43,16 @@ real-world ai applications worth building
 <tr>
 <td align="center" width="50%" valign="top">
 
-<h3>✿ ask me about</h3>
+<h3>Ask Me About</h3>
 
-**python · artificial intelligence · hindustani classical music**
+Python, artificial intelligence, and Hindustani classical music
 
 </td>
 <td align="center" width="50%" valign="top">
 
-<h3>✿ fun fact</h3>
+<h3>Fun Fact</h3>
 
-**an aspiring ai engineer and a hindustani classical vocalist with over nine years of musical training**
+An AI engineer in training and a Hindustani classical vocalist with over nine years of formal training
 
 </td>
 </tr>
