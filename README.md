@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF6FB5,B07CFF,FF9FCB&height=260&section=header&text=Shreeya%20Joshi&fontSize=76&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=36&duration=3500&pause=1200&color=FF8FC7&center=true&vCenter=true&width=800&height=70&lines=aspiring+ai+engineer;hindustani+classical+vocalist;nine+years+of+riyaz+and+counting" alt="typing animation" />
-
-<br/>
-
-<img src="quotes.svg" width="860" alt="rotating quotes" />
+<img src="hero.svg" width="100%" alt="Shreeya Joshi" />
 
 </div>
 
@@ -14,99 +8,57 @@
 
 <table align="center">
 <tr>
-<td width="50%" valign="top">
-
-<h3>Currently</h3>
-
-Building a strong foundation in computer science<br/>
-Studying data structures and algorithms<br/>
-Learning machine learning and AI security<br/>
-Sharpening problem-solving through consistent practice
-
+<td align="center" valign="middle">
+<img src="profile.png" width="300" alt="Shreeya Joshi" />
 </td>
-<td width="50%" valign="top">
-
-<h3>Looking For</h3>
-
-Collaborators in AI/ML and data science<br/>
-AI security and open-source projects<br/>
-Open-source contribution opportunities<br/>
-Real-world AI applications
-
+<td align="center" valign="middle">
+<img src="about.svg" width="520" alt="About Me" />
 </td>
 </tr>
 </table>
 
-<br/>
-
-<table align="center">
-<tr>
-<td align="center" width="50%" valign="top">
-
-<h3>Ask Me About</h3>
-
-Python, artificial intelligence, and Hindustani classical music
-
-</td>
-<td align="center" width="50%" valign="top">
-
-<h3>Fun Fact</h3>
-
-An AI engineer in training and a Hindustani classical vocalist with over nine years of formal training
-
-</td>
-</tr>
-</table>
-
-<br/>
-
 <div align="center">
 
-<h2>✿ tech stack ✿</h2>
-
-<img src="https://img.shields.io/badge/C-FF8FC7?style=for-the-badge&logo=c&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/Java-B07CFF?style=for-the-badge&logo=openjdk&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/Python-FFB3D9?style=for-the-badge&logo=python&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/HTML5-FF8FC7?style=for-the-badge&logo=html5&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/CSS3-B07CFF?style=for-the-badge&logo=css3&logoColor=1A0F18" />
+<img src="currently.svg" width="400" alt="Currently" />
+<img src="looking-for.svg" width="400" alt="Looking For" />
 <br/>
-<img src="https://img.shields.io/badge/NumPy-FFB3D9?style=for-the-badge&logo=numpy&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/pandas-FF8FC7?style=for-the-badge&logo=pandas&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/scikit--learn-B07CFF?style=for-the-badge&logo=scikit-learn&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/Matplotlib-FFB3D9?style=for-the-badge&logo=matplotlib&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/Git-FF8FC7?style=for-the-badge&logo=git&logoColor=1A0F18" />
-<img src="https://img.shields.io/badge/GitHub-B07CFF?style=for-the-badge&logo=github&logoColor=1A0F18" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<h2>✿ github ✿</h2>
-
-<img src="https://github-readme-stats.shion.dev/api?username=Shreeyacodes&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=FF8FC7&icon_color=FF9FCB&text_color=F5DCEB&ring_color=FF8FC7" width="480" alt="github stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Shreeyacodes&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0D1117&title_color=FF8FC7&text_color=F5DCEB" width="480" alt="top languages" />
-<br/><br/>
-<img src="https://streak-stats.demolab.com/?user=Shreeyacodes&hide_border=true&background=0D1117&ring=FF8FC7&fire=FF6FB5&currStreakLabel=FF8FC7&sideLabels=F5DCEB&dates=C4A6B8&sideNums=F5DCEB&currStreakNum=FFFFFF" width="560" alt="streak stats" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<h2>✿ say hello ✿</h2>
-
-<a href="https://instagram.com/shreeyaajoshii"><img src="https://img.shields.io/badge/instagram-FF8FC7?style=for-the-badge&logo=instagram&logoColor=1A0F18" /></a>
-<a href="https://www.linkedin.com/in/shreeya-joshi-4ab010231/"><img src="https://img.shields.io/badge/linkedin-B07CFF?style=for-the-badge&logo=linkedin&logoColor=1A0F18" /></a>
-<a href="https://mastodon.social/@Shreeya"><img src="https://img.shields.io/badge/mastodon-FFB3D9?style=for-the-badge&logo=mastodon&logoColor=1A0F18" /></a>
-<a href="mailto:jshreeya05@gmail.com"><img src="https://img.shields.io/badge/email-FF8FC7?style=for-the-badge&logo=gmail&logoColor=1A0F18" /></a>
+<img src="ask-me-about.svg" width="400" alt="Ask Me About" />
+<img src="fun-fact.svg" width="400" alt="Fun Fact" />
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Shreeyacodes&label=profile+views&color=B07CFF&style=for-the-badge" alt="profile views" />
+<img src="stack.svg" width="820" alt="Tech Stack" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=FF9FCB,B07CFF,FF6FB5&height=140&section=footer" width="100%" />
+<br/>
+
+<div align="center">
+
+<h2>✦ github ✦</h2>
+
+<img src="https://github-readme-stats.shion.dev/api?username=Shreeyacodes&hide_border=true&include_all_commits=true&count_private=true&bg_color=0B0614&title_color=FF9FCB&icon_color=C4A5FF&text_color=F3E8FF&ring_color=FF8FC7" width="480" alt="GitHub stats" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Shreeyacodes&hide_border=true&include_all_commits=true&count_private=true&layout=compact&bg_color=0B0614&title_color=FF9FCB&text_color=F3E8FF" width="480" alt="Top languages" />
+<br/><br/>
+<img src="https://streak-stats.demolab.com/?user=Shreeyacodes&hide_border=true&background=0B0614&ring=FF8FC7&fire=FF6FB5&currStreakLabel=FF9FCB&sideLabels=F3E8FF&dates=C4A5FF&sideNums=F3E8FF&currStreakNum=FFFFFF" width="560" alt="Streak stats" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<h2>✦ say hello ✦</h2>
+
+<a href="https://instagram.com/shreeyaajoshii"><img src="https://img.shields.io/badge/instagram-FF8FC7?style=for-the-badge&logo=instagram&logoColor=1A0B2E" /></a>
+<a href="https://www.linkedin.com/in/shreeya-joshi-4ab010231/"><img src="https://img.shields.io/badge/linkedin-C4A5FF?style=for-the-badge&logo=linkedin&logoColor=1A0B2E" /></a>
+<a href="https://mastodon.social/@Shreeya"><img src="https://img.shields.io/badge/mastodon-FFB3D9?style=for-the-badge&logo=mastodon&logoColor=1A0B2E" /></a>
+<a href="mailto:jshreeya05@gmail.com"><img src="https://img.shields.io/badge/email-FF8FC7?style=for-the-badge&logo=gmail&logoColor=1A0B2E" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Shreeyacodes&label=profile+views&color=7A3FD1&style=for-the-badge" alt="profile views" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0B0614,4B1E6B,D4488F&height=120&section=footer" width="100%" />
